@@ -32,7 +32,7 @@
 
     {% if PROGRAMMABLE_SEARCH_ENGINE %}
     <div class="search">
-        <script async src="{{ PROGRAMMABLE_SEARCH_ENGINE }}">
+        <script async src="https://cse.google.com/cse.js?cx={{ PROGRAMMABLE_SEARCH_ENGINE }}">
         </script>
         <div class="gcse-search"></div>
     </div>
@@ -44,7 +44,7 @@
             <a href="{{ SITEURL }}/{{ p.url }}">{{ p.metadata.get('display_as', p.title) }}</a>
         {% endfor %}
         {% if MASTODON_URL %}
-            <a href="{{ MASTODON_URL }}" rel="me" aria-label="Mastodon">
+            <a href="https://mastodon.social/@{{ MASTODON_URL }}" rel="me" aria-label="Mastodon">
                 <i class="fa-brands fa-mastodon" aria-hidden="true"></i>
             </a>
         {% endif %}
