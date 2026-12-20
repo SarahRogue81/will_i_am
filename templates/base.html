@@ -43,8 +43,8 @@
         {% for p in pages if p.save_as != 'index.html' %}
             <a href="{{ SITEURL }}/{{ p.url }}">{{ p.metadata.get('display_as', p.title) }}</a>
         {% endfor %}
-        {% if MASTODON_URL %}
-            <a href="https://mastodon.social/@{{ MASTODON_URL }}" rel="me" aria-label="Mastodon">
+        {% if MASTODON_USERNAME %}
+            <a href="https://mastodon.social/@{{ MASTODON_USERNAME }}" rel="me" aria-label="Mastodon">
                 <i class="fa-brands fa-mastodon" aria-hidden="true"></i>
             </a>
         {% endif %}
