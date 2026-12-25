@@ -63,7 +63,7 @@
             <ul>
                 {% if FEED_ALL_ATOM %}
                 <li><a href="{{ FEED_DOMAIN }}/{{ FEED_ALL_ATOM_URL | default(FEED_ALL_ATOM) }}">
-                    <i class="fa-solid fa-rss" aria-hidden="true"></i>Newsfeed</a></li>
+                    <i class="fa-solid fa-rss" aria-hidden="true"></i> Newsfeed</a></li>
                 {% endif %}
                 {% if BLUESKY_HANDLE %}
                 <li><a href="https://bsky.app/profile/{{ BLUESKY_HANDLE }}">
